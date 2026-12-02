@@ -28,7 +28,7 @@ public class HomePage extends BasePage {
 	@FindBy(css = ".fa-cart-shopping")
 	private WebElement cartIcon;
 
-	@FindBy(css = "div container-fluid text-center bg-light py-2")
+	@FindBy(css = "div.container-fluid.text-center.bg-light.py-2")
 	private WebElement footerCompanyInfo;
 
 	public HomePage(WebDriver driver) {
@@ -52,6 +52,9 @@ public class HomePage extends BasePage {
 	}
 
 	public String getCompanyInfo() {
+		wait.until(ExpectedConditions.visibilityOf(footerCompanyInfo));
+		((JavascriptExecutor) driver).executeScript("arguments[0].scrollIntoView({block:'center'});",
+				footerCompanyInfo);
 		return footerCompanyInfo.getText();
 	}
 
