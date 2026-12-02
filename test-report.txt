@@ -1,0 +1,43 @@
+testUserRegistration | Test started | PASSED
+testUserRegistration | Test executed successfully | PASSED
+loginTest | Test started | PASSED
+loginTest | Test executed successfully | PASSED
+verifyProfileData | Test started | PASSED
+verifyProfileData | Test failed: expected:<[Hettinger Squar]e> but was:<[Glover Stravenu]e> | FAILED
+addThreeProductsToCart | Test started | PASSED
+addThreeProductsToCart | Item: Combination Pliers  | Price: $14.15 | Qty: 1
+addThreeProductsToCart | Item: Pliers  | Price: $12.01 | Qty: 1
+addThreeProductsToCart | Item: Bolt Cutters  | Price: $48.41 | Qty: 1
+addThreeProductsToCart | Displayed total: $$74.57
+addThreeProductsToCart | Expected total: $74.57
+addThreeProductsToCart | Displayed total: 74.57
+addThreeProductsToCart | Cene se poklapaju! Ukupno: $74.57 | PASSED
+addThreeProductsToCart | Test executed successfully | PASSED
+measurePageLoadTimes | Test started | PASSED
+measurePageLoadTimes | Page https://practicesoftwaretesting.com/ loaded in 2.496s
+measurePageLoadTimes | Page https://practicesoftwaretesting.com/auth/login loaded in 0.749s
+measurePageLoadTimes | Page https://practicesoftwaretesting.com/auth/register loaded in 0.648s
+measurePageLoadTimes | Page https://practicesoftwaretesting.com/contact loaded in 1.023s
+measurePageLoadTimes | Page https://practicesoftwaretesting.com/category/hand-tools loaded in 0.395s
+measurePageLoadTimes | Average load time across 5 pages: 1,062s
+measurePageLoadTimes | Test executed successfully | PASSED
+CompanyInfoTest | Test started | PASSED
+CompanyInfoTest | Test failed: Unable to locate element: container-fluid text-center bg-light py-2
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [cec8c560-87e0-40ff-8b26-7331ba50eee5, findElement {using=css selector, value=container-fluid text-center bg-light py-2}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0, moz:accessibilityChecks: false, moz:buildID: 20261118180411, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 17512, moz:profile: C:\Users\Korisnik\AppData\L..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: cec8c560-87e0-40ff-8b26-7331ba50eee5 | FAILED
+Test Name: CompanyInfoTest
+Result: FAILED
+Error: Unable to locate element: container-fluid text-center bg-light py-2
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [cec8c560-87e0-40ff-8b26-7331ba50eee5, findElement {using=css selector, value=container-fluid text-center bg-light py-2}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 161.0, moz:accessibilityChecks: false, moz:buildID: 20261118180411, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 17512, moz:profile: C:\Users\Korisnik\AppData\L..., moz:shutdownTimeout: 73000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Session ID: cec8c560-87e0-40ff-8b26-7331ba50eee5
+-------------------------------------------------
